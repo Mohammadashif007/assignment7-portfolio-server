@@ -1,9 +1,9 @@
 import { Server } from "http";
 import { PrismaClient } from "./generated/prisma";
 import app from "./app";
-import { envVars } from "./app/config/env";
+import { envVars, prisma } from "./app/config/env";
 
-const prisma = new PrismaClient();
+
 let server: Server;
 
 const startServer = async () => {
